@@ -134,3 +134,199 @@ footer {
     justify-content: center;
     gap: 15px;
 }
+/* ===== Ekskul ===== */
+.grup-ekskul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.kartu-ekskul {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-top: 5px solid #f5b301;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.kartu-ekskul:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.kartu-ekskul .ikon {
+    font-size: 3em;
+    margin: 0;
+    text-align: center;
+}
+
+.kartu-ekskul h3 {
+    color: #1e5aa8;
+    margin: 10px 0 5px 0;
+    text-align: center;
+}
+
+.kartu-ekskul ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    color: #555555;
+    font-size: 0.9em;
+}
+/* ===== Galeri dokumentasi ===== */
+.galeri {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.foto {
+    margin: 0;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.foto:hover img {
+    transform: scale(1.08);
+}
+
+.foto figcaption {
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #1e5aa8;
+}
+/* ===== Kalkulator ===== */
+.kalkulator {
+    max-width: 320px;
+    margin: 20px auto;
+    background-color: #163f75;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+#layar {
+    background-color: #e8f0fb;
+    color: #163f75;
+    font-size: 2.2em;
+    text-align: right;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    word-break: break-all;
+}
+
+.tombol-grup {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.kalkulator button {
+    font-size: 1.4em;
+    padding: 18px 0;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    color: #163f75;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.kalkulator button:hover {
+    filter: brightness(0.9);
+}
+
+.kalkulator button:active {
+    transform: scale(0.92);
+}
+
+.kalkulator .tombol-operator {
+    background-color: #f5b301;
+}
+
+.kalkulator .tombol-hapus {
+    grid-column: span 2;
+    background-color: #e74c3c;
+    color: white;
+}
+
+.kalkulator .tombol-samadengan {
+    grid-row: span 2;
+    background-color: #2ecc71;
+    color: white;
+}
+
+.kalkulator .tombol-nol {
+    grid-column: span 2;
+}
+/* ===== Ensiklopedia ===== */
+#pencarian {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1.1em;
+    border: 2px solid #1e5aa8;
+    border-radius: 30px;
+    outline: none;
+}
+
+#pencarian:focus {
+    box-shadow: 0 0 0 4px rgba(30, 90, 168, 0.2);
+}
+
+#jumlah {
+    color: #777777;
+    font-size: 0.9em;
+}
+
+.daftar-istilah {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.kartu-istilah {
+    background-color: #f0f5fc;
+    border-left: 5px solid #1e5aa8;
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+
+.kartu-istilah h3 {
+    margin: 8px 0 5px 0;
+    color: #1e5aa8;
+}
+
+.kartu-istilah p {
+    margin: 0;
+}
+
+.label-kategori {
+    background-color: #f5b301;
+    color: #163f75;
+    font-size: 0.75em;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.kosong {
+    text-align: center;
+    color: #777777;
+    font-size: 1.2em;
+}

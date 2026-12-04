@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator - Kelas 8I SMPN 13 Makassar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kelas 8I</h1>
+        <p>SMPN 13 Makassar</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="jadwal.html">Jadwal</a>
+        <a href="struktur.html">Struktur Kelas</a>
+        <a href="ekskul.html">Ekskul</a>
+        <a href="dokumentasi.html">Dokumentasi</a>
+        <a href="kalkulator.html">Kalkulator</a>
+        <a href="ensiklopedia.html">Ensiklopedia</a>
+    </nav>
+
+    <main>
+        <h2>🧮 Kalkulator</h2>
+
+        <div class="kalkulator">
+            <div id="layar">0</div>
+
+            <div class="tombol-grup">
+                <button class="tombol-hapus" onclick="hapusSemua()">C</button>
+                <button class="tombol-operator" onclick="tekanOperator('/')">÷</button>
+                <button class="tombol-operator" onclick="tekanOperator('*')">×</button>
+
+                <button onclick="tekanAngka('7')">7</button>
+                <button onclick="tekanAngka('8')">8</button>
+                <button onclick="tekanAngka('9')">9</button>
+                <button class="tombol-operator" onclick="tekanOperator('-')">−</button>
+
+                <button onclick="tekanAngka('4')">4</button>
+                <button onclick="tekanAngka('5')">5</button>
+                <button onclick="tekanAngka('6')">6</button>
+                <button class="tombol-operator" onclick="tekanOperator('+')">+</button>
+
+                <button onclick="tekanAngka('1')">1</button>
+                <button onclick="tekanAngka('2')">2</button>
+                <button onclick="tekanAngka('3')">3</button>
+                <button class="tombol-samadengan" onclick="hitung()">=</button>
+
+                <button class="tombol-nol" onclick="tekanAngka('0')">0</button>
+                <button onclick="tekanKoma()">,</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kelas 8I - SMPN 13 Makassar</p>
+    </footer>
+
+    <script src="kalkulator.js"></script>
+</body>
+</html>
