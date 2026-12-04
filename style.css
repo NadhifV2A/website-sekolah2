@@ -85,3 +85,52 @@ footer {
     color: #777777;
     font-size: 0.9em;
 }
+/* ===== Struktur kelas ===== */
+.bagan {
+    margin-bottom: 30px;
+}
+
+.baris {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.kartu {
+    background-color: #f0f5fc;
+    border: 2px solid #1e5aa8;
+    border-radius: 10px;
+    padding: 12px 20px;
+    min-width: 180px;
+    text-align: center;
+}
+
+.kartu-utama {
+    background-color: #1e5aa8;
+    color: white;
+}
+
+.jabatan {
+    margin: 0;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.nama {
+    margin: 5px 0 0 0;
+}
+
+.garis {
+    width: 2px;
+    height: 25px;
+    background-color: #1e5aa8;
+    margin: 0 auto;
+}
+
+.grup-divisi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
